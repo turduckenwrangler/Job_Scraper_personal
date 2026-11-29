@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-28 22:35 UTC",
+  "scraped_at": "2026-11-29 22:44 UTC",
   "total": 7,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "County of Mendocino",
@@ -58,14 +58,24 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Mendocino",
-      "title": "Hazardous Materials Operations Specialist",
-      "location": "Ukiah, CA",
-      "url": "https://www.governmentjobs.com/jobs/5554968-0/hazardous-materials-operations-specialist",
+      "company": "Orange County Water District",
+      "title": "Environmental Specialist/Field Biologist",
+      "location": "Anaheim, CA",
+      "url": "https://www.governmentjobs.com/jobs/5552668-0/environmental-specialist-field-biologist",
       "date_posted": "",
-      "salary": "$70,345.60 - $85,488.00 Annually",
+      "salary": "$91,332.80 - $114,171.20 Annually",
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Orange County Water District",
+      "title": "Environmental Specialist/Field Biologist",
+      "location": "Anaheim, CA",
+      "url": "https://www.governmentjobs.com/jobs/5552668-0/environmental-specialist-field-biologist",
+      "date_posted": "",
+      "salary": "$91,332.80 - $114,171.20 Annually",
+      "ats": "NEOGOV"
+    }
+  ]
 }

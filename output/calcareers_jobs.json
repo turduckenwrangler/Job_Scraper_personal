@@ -1,17 +1,8 @@
 {
-  "scraped_at": "2026-11-27 23:59 UTC",
+  "scraped_at": "2026-12-01 06:39 UTC",
   "total": 11,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "Department of Parks & Recreation",
-      "title": "ENVIRONMENTAL SCIENTIST (PI)",
-      "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538867",
-      "date_posted": "2026-11-17",
-      "salary": "$26.26 - $56.46",
-      "ats": "CalCareers"
-    },
     {
       "company": "Delta Stewardship Council",
       "title": "Environmental Scientist",
@@ -36,15 +27,6 @@
       "location": "Yolo County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536356",
       "date_posted": "2026-11-16",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
-    {
-      "company": "Department of Forestry & Fire Protection",
-      "title": "Environmental Specialist",
-      "location": "Santa Clara County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=537413",
-      "date_posted": "2026-10-30",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },
@@ -81,6 +63,24 @@
       "location": "Sacramento County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540626",
       "date_posted": "2026-11-20",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Water Resources",
+      "title": "Environmental Compliance and Hazardous Materials Scientist",
+      "location": "Yolo County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540823",
+      "date_posted": "2026-11-30",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Food & Agriculture",
+      "title": "ENVIRONMENTAL SCIENTIST",
+      "location": "Sacramento County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540907",
+      "date_posted": "2026-11-24",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },

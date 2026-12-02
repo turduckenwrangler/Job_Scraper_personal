@@ -1,35 +1,8 @@
 {
-  "scraped_at": "2026-12-01 06:56 UTC",
-  "total": 9,
-  "new_count": 3,
+  "scraped_at": "2026-12-02 13:56 UTC",
+  "total": 6,
+  "new_count": 0,
   "jobs": [
-    {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
-      "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Mendocino",
-      "title": "Environmental Health Manager",
-      "location": "Ukiah, CA",
-      "url": "https://www.governmentjobs.com/jobs/5548896-0/environmental-health-manager",
-      "date_posted": "",
-      "salary": "$99,944.00 - $121,492.80 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Sonoma (CA)",
-      "title": "Environmental Health Program Manager",
-      "location": "Santa Rosa, CA",
-      "url": "https://www.governmentjobs.com/jobs/5537308-0/environmental-health-program-manager",
-      "date_posted": "",
-      "salary": "$137,875.15 - $167,574.86 Annually",
-      "ats": "NEOGOV"
-    },
     {
       "company": "County of Contra Costa",
       "title": "Environmental Health Specialist III",
@@ -85,33 +58,5 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
-      "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "Santa Clarita Valley Water Agency",
-      "title": "Water Quality Specialist I, II, Senior",
-      "location": "Santa Clarita, CA",
-      "url": "https://www.governmentjobs.com/jobs/5563314-0/water-quality-specialist-i-ii-senior",
-      "date_posted": "",
-      "salary": "$94,764.84 - $102,024.00 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Mendocino",
-      "title": "Hazardous Materials Operations Specialist",
-      "location": "Ukiah, CA",
-      "url": "https://www.governmentjobs.com/jobs/5554968-0/hazardous-materials-operations-specialist",
-      "date_posted": "",
-      "salary": "$70,345.60 - $85,488.00 Annually",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

@@ -1,17 +1,8 @@
 {
-  "scraped_at": "2026-12-01 06:39 UTC",
-  "total": 11,
+  "scraped_at": "2026-12-02 13:45 UTC",
+  "total": 12,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "Delta Stewardship Council",
-      "title": "Environmental Scientist",
-      "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=525875",
-      "date_posted": "2026-11-12",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
     {
       "company": "Department of Food & Agriculture",
       "title": "ENVIRONMENTAL SCIENTIST",
@@ -33,15 +24,6 @@
     {
       "company": "State Water Resources Control Board",
       "title": "Environmental Scientist",
-      "location": "Alameda County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539007",
-      "date_posted": "2026-11-18",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
-    {
-      "company": "State Water Resources Control Board",
-      "title": "Environmental Scientist",
       "location": "El Dorado County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539345",
       "date_posted": "2026-11-20",
@@ -53,6 +35,15 @@
       "title": "ENVIRONMENTAL SCIENTIST",
       "location": "Fresno County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539359",
+      "date_posted": "2026-11-18",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "State Water Resources Control Board",
+      "title": "Environmental Scientist",
+      "location": "Alameda County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539007",
       "date_posted": "2026-11-18",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
@@ -81,6 +72,24 @@
       "location": "Sacramento County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540907",
       "date_posted": "2026-11-24",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Fish and Wildlife",
+      "title": "Environmental Scientist",
+      "location": "San Diego County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540999",
+      "date_posted": "2026-11-24",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Fish and Wildlife",
+      "title": "Environmental Scientist - Terrestrial",
+      "location": "Yolo County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541256",
+      "date_posted": "2026-11-30",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },

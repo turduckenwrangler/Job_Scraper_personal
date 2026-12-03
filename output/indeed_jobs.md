@@ -1,14 +1,14 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-02 13:20 UTC*
+*Last updated: 2026-12-03 17:49 UTC*
 
 **2 new role(s)** since last run · 2 total in last 24h
 
-### [Environmental Scientist - Emissions Testing](https://www.indeed.com/viewjob?jk=ef339cb056388da3) — TRC
-- 📍 **Location:** Santa Ana, CA, USA
-- 💰 **Salary:** $26.75–$33/hr
-- 🕒 **Posted:** 2026-12-02
+### [Supervisory Environmental Protection Specialist](https://www.indeed.com/viewjob?jk=1e383c302f619228) — Federal Emergency Management Agency
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $157k–$197k/yr
+- 🕒 **Posted:** 2026-12-03
 
-### [Environmental Protection Specialist](https://www.indeed.com/viewjob?jk=2b3c0ccabd6fa583) — US Department of Veterans Affairs
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $63k–$121k/yr
-- 🕒 **Posted:** 2026-12-01
+### [Environmental Specialist- Special Waste](https://www.indeed.com/viewjob?jk=984d403dce402a8b) — Waste Connections
+- 📍 **Location:** Vancouver, WA, USA
+- 💰 **Salary:** $88k–$96k/yr
+- 🕒 **Posted:** 2026-12-02

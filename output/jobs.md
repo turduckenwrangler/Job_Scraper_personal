@@ -1,8 +1,8 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-03 02:46 UTC*
+*Last updated: 2026-12-04 04:59 UTC*
 
 **1 new role(s)** since last run · 1 total in last 24h
 
-### [GHD Graduate Program 2026/27 - WA - Graduate Hydrology and Water Resources](https://www.linkedin.com/jobs/view/4469712551/) — GHD
+### [Early-Career Hazardous Materials Consultant - Perth, WA](https://www.linkedin.com/jobs/view/4494487244/) — Tetra Tech
 - 📍 **Location:** Perth, Western Australia, Australia
-- 🕒 **Posted:** 2026-12-02
+- 🕒 **Posted:** 2026-12-03

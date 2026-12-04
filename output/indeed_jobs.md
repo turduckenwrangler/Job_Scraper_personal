@@ -1,14 +1,14 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-03 17:49 UTC*
+*Last updated: 2026-12-04 09:19 UTC*
 
-**2 new role(s)** since last run · 2 total in last 24h
+**2 new role(s)** since last run · 3 total in last 24h
 
-### [Supervisory Environmental Protection Specialist](https://www.indeed.com/viewjob?jk=1e383c302f619228) — Federal Emergency Management Agency
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $157k–$197k/yr
+### [Wastewater Environmental Specialist](https://www.indeed.com/viewjob?jk=42e7eb3d311bc525) — City of Oxnard
+- 📍 **Location:** Oxnard, CA, USA
+- 💰 **Salary:** $71k–$100k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Assistant Specialist for Zhang Lab_Dept of Environmental Toxicology](https://www.indeed.com/viewjob?jk=7ce521c3edc6b1ba) — UC Davis
+- 📍 **Location:** Davis, CA, USA
+- 💰 **Salary:** $66k–$73k/yr
 - 🕒 **Posted:** 2026-12-03
-
-### [Environmental Specialist- Special Waste](https://www.indeed.com/viewjob?jk=984d403dce402a8b) — Waste Connections
-- 📍 **Location:** Vancouver, WA, USA
-- 💰 **Salary:** $88k–$96k/yr
-- 🕒 **Posted:** 2026-12-02

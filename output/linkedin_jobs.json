@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-04 10:25 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-04 23:16 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Revolution Medicines",
+      "title": "Senior Director, Toxicology",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4456605832/",
+      "date_posted": "2026-12-04",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Revolution Medicines",
+      "title": "Senior Director, Toxicology",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4456605832/",
+      "date_posted": "2026-12-04",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ]
 }

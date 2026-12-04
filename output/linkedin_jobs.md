@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-04 10:25 UTC*
+*Last updated: 2026-12-04 23:16 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Senior Director, Toxicology](https://www.linkedin.com/jobs/view/4456605832/) — Revolution Medicines
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-04

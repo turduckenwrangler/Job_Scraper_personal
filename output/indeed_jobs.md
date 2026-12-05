@@ -1,14 +1,18 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-04 09:19 UTC*
+*Last updated: 2026-12-05 03:54 UTC*
 
-**2 new role(s)** since last run · 3 total in last 24h
+**3 new role(s)** since last run · 3 total in last 24h
 
-### [Wastewater Environmental Specialist](https://www.indeed.com/viewjob?jk=42e7eb3d311bc525) — City of Oxnard
-- 📍 **Location:** Oxnard, CA, USA
-- 💰 **Salary:** $71k–$100k/yr
+### [Water Quality Specialist](https://www.indeed.com/viewjob?jk=fd55a5b33e653ebe) — City of Simi Valley
+- 📍 **Location:** Simi Valley, CA, USA
+- 💰 **Salary:** $108k–$131k/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=d65160059b1e698e) — DEPARTMENT OF WATER RESOURCES
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $4551–$9787/mo
 - 🕒 **Posted:** 2026-12-04
 
-### [Assistant Specialist for Zhang Lab_Dept of Environmental Toxicology](https://www.indeed.com/viewjob?jk=7ce521c3edc6b1ba) — UC Davis
-- 📍 **Location:** Davis, CA, USA
-- 💰 **Salary:** $66k–$73k/yr
-- 🕒 **Posted:** 2026-12-03
+### [Environmental Scientist Management](https://www.indeed.com/viewjob?jk=bbf9bf820807a794) — Stantec
+- 📍 **Location:** Portland, OR, USA
+- 🕒 **Posted:** 2026-12-04

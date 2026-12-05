@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-04 23:18 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-05 22:50 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Simi Valley",
+      "title": "Water Quality Specialist",
+      "location": "Ventura County",
+      "url": "https://www.calopps.org/simi-valley/job-20793538",
+      "date_posted": "",
+      "salary": "$107,545.98-$131,429.16 Annually",
+      "ats": "CalOpps"
+    },
     {
       "company": "Simi Valley",
       "title": "Environmental Compliance Programs Analyst (Limited-Term)",
@@ -13,5 +22,15 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Simi Valley",
+      "title": "Water Quality Specialist",
+      "location": "Ventura County",
+      "url": "https://www.calopps.org/simi-valley/job-20793538",
+      "date_posted": "",
+      "salary": "$107,545.98-$131,429.16 Annually",
+      "ats": "CalOpps"
+    }
+  ]
 }

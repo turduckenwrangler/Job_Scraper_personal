@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-05 22:50 UTC",
+  "scraped_at": "2026-12-06 23:08 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Simi Valley",
@@ -22,15 +22,5 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Simi Valley",
-      "title": "Water Quality Specialist",
-      "location": "Ventura County",
-      "url": "https://www.calopps.org/simi-valley/job-20793538",
-      "date_posted": "",
-      "salary": "$107,545.98-$131,429.16 Annually",
-      "ats": "CalOpps"
-    }
-  ]
+  "new_jobs": []
 }

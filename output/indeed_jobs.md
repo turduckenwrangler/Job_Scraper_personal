@@ -1,18 +1,14 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-05 03:54 UTC*
+*Last updated: 2026-12-06 03:33 UTC*
 
-**3 new role(s)** since last run · 3 total in last 24h
+**2 new role(s)** since last run · 2 total in last 24h
 
-### [Water Quality Specialist](https://www.indeed.com/viewjob?jk=fd55a5b33e653ebe) — City of Simi Valley
-- 📍 **Location:** Simi Valley, CA, USA
-- 💰 **Salary:** $108k–$131k/yr
+### [SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)](https://www.indeed.com/viewjob?jk=0f275c2d10397924) — Department of Resources Recycling & Recovery
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $8055–$11k/mo
 - 🕒 **Posted:** 2026-12-05
 
-### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=d65160059b1e698e) — DEPARTMENT OF WATER RESOURCES
+### [AIR POLLUTION SPECIALIST](https://www.indeed.com/viewjob?jk=dd363c0716ee363f) — State Air Resources Board
 - 📍 **Location:** CA, USA
-- 💰 **Salary:** $4551–$9787/mo
-- 🕒 **Posted:** 2026-12-04
-
-### [Environmental Scientist Management](https://www.indeed.com/viewjob?jk=bbf9bf820807a794) — Stantec
-- 📍 **Location:** Portland, OR, USA
-- 🕒 **Posted:** 2026-12-04
+- 💰 **Salary:** $5918–$11k/mo
+- 🕒 **Posted:** 2026-12-05

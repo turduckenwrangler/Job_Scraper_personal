@@ -1,14 +1,9 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-06 03:33 UTC*
+*Last updated: 2026-12-06 12:55 UTC*
 
-**2 new role(s)** since last run · 2 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-### [SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)](https://www.indeed.com/viewjob?jk=0f275c2d10397924) — Department of Resources Recycling & Recovery
-- 📍 **Location:** CA, USA
-- 💰 **Salary:** $8055–$11k/mo
-- 🕒 **Posted:** 2026-12-05
-
-### [AIR POLLUTION SPECIALIST](https://www.indeed.com/viewjob?jk=dd363c0716ee363f) — State Air Resources Board
-- 📍 **Location:** CA, USA
-- 💰 **Salary:** $5918–$11k/mo
-- 🕒 **Posted:** 2026-12-05
+### [WATER RESOURCES HYDROLOGIST](https://www.indeed.com/viewjob?jk=ed5ef56a4a2c24f9) — County of Monterey, CA
+- 📍 **Location:** Salinas, CA, USA
+- 💰 **Salary:** $7191.95–$9823/mo
+- 🕒 **Posted:** 2026-12-06

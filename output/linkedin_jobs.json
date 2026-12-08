@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-07 04:59 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-08 05:31 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Maranoa Regional Council",
+      "title": "Environmental Health Officer",
+      "location": "Roma, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4496861187/",
+      "date_posted": "2026-12-08",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Maranoa Regional Council",
+      "title": "Environmental Health Officer",
+      "location": "Roma, Queensland, Australia",
+      "url": "https://www.linkedin.com/jobs/view/4496861187/",
+      "date_posted": "2026-12-08",
+      "salary": "",
+      "ats": "LinkedIn"
+    }
+  ]
 }

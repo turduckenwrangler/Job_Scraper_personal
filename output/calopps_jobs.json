@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-06 23:08 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-08 05:31 UTC",
+  "total": 3,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Valley Water",
+      "title": "Associate Water Resources Specialist- Stream Maintenance Program",
+      "location": "South Bay",
+      "url": "https://www.calopps.org/valley-water/job-20796995",
+      "date_posted": "",
+      "salary": "$151,049.60-$193,377.60 Annually",
+      "ats": "CalOpps"
+    },
     {
       "company": "Simi Valley",
       "title": "Water Quality Specialist",
@@ -22,5 +31,15 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Valley Water",
+      "title": "Associate Water Resources Specialist- Stream Maintenance Program",
+      "location": "South Bay",
+      "url": "https://www.calopps.org/valley-water/job-20796995",
+      "date_posted": "",
+      "salary": "$151,049.60-$193,377.60 Annually",
+      "ats": "CalOpps"
+    }
+  ]
 }

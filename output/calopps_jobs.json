@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-08 05:31 UTC",
+  "scraped_at": "2026-12-09 01:58 UTC",
   "total": 3,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Valley Water",
@@ -31,15 +31,5 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Valley Water",
-      "title": "Associate Water Resources Specialist- Stream Maintenance Program",
-      "location": "South Bay",
-      "url": "https://www.calopps.org/valley-water/job-20796995",
-      "date_posted": "",
-      "salary": "$151,049.60-$193,377.60 Annually",
-      "ats": "CalOpps"
-    }
-  ]
+  "new_jobs": []
 }

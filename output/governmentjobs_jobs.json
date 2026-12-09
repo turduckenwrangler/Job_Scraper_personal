@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-08 05:31 UTC",
+  "scraped_at": "2026-12-09 01:58 UTC",
   "total": 11,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Butte County",
@@ -103,24 +103,5 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Contra Costa",
-      "title": "Environmental Health Specialist III",
-      "location": "Concord, CA",
-      "url": "https://www.governmentjobs.com/jobs/5495106-0/environmental-health-specialist-iii",
-      "date_posted": "",
-      "salary": "$121,980.84 - $148,268.47 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Mendocino",
-      "title": "Hazardous Materials Operations Specialist",
-      "location": "Ukiah, CA",
-      "url": "https://www.governmentjobs.com/jobs/5554968-0/hazardous-materials-operations-specialist",
-      "date_posted": "",
-      "salary": "$70,345.60 - $85,488.00 Annually",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

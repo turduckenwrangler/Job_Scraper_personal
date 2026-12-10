@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09 01:58 UTC",
-  "total": 11,
-  "new_count": 0,
+  "scraped_at": "2026-12-10 06:37 UTC",
+  "total": 7,
+  "new_count": 2,
   "jobs": [
     {
       "company": "Butte County",
@@ -22,21 +22,12 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Contra Costa",
-      "title": "Environmental Health Specialist III",
-      "location": "Concord, CA",
-      "url": "https://www.governmentjobs.com/jobs/5495106-0/environmental-health-specialist-iii",
+      "company": "County of Riverside",
+      "title": "Business Process Analyst II - Environmental Health",
+      "location": "Riverside",
+      "url": "https://www.governmentjobs.com/jobs/5571304-0/business-process-analyst-ii-environmental-health",
       "date_posted": "",
-      "salary": "$121,980.84 - $148,268.47 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Marin",
-      "title": "Environmental Health Specialist II (Land Use and Consumer Protection)",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/5553082-0/environmental-health-specialist-ii-land-use-and-consumer-protection",
-      "date_posted": "",
-      "salary": "$104,637.00 - $124,956.00 Annually",
+      "salary": "$93,554.36 - $126,596.56 Annually",
       "ats": "NEOGOV"
     },
     {
@@ -67,41 +58,33 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Mendocino",
-      "title": "Hazardous Materials Operations Specialist",
-      "location": "Ukiah, CA",
-      "url": "https://www.governmentjobs.com/jobs/5554968-0/hazardous-materials-operations-specialist",
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
       "date_posted": "",
-      "salary": "$70,345.60 - $85,488.00 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
-      "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "Orange County Water District",
-      "title": "Environmental Specialist/Field Biologist",
-      "location": "Anaheim, CA",
-      "url": "https://www.governmentjobs.com/jobs/5552668-0/environmental-specialist-field-biologist",
-      "date_posted": "",
-      "salary": "$91,332.80 - $114,171.20 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "City of Oxnard",
-      "title": "Wastewater Environmental Specialist",
-      "location": "Oxnard, CA",
-      "url": "https://www.governmentjobs.com/jobs/5567663-0/wastewater-environmental-specialist",
-      "date_posted": "",
-      "salary": "$70,571.49 - $99,657.38 Annually",
+      "salary": "",
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "County of Riverside",
+      "title": "Business Process Analyst II - Environmental Health",
+      "location": "Riverside",
+      "url": "https://www.governmentjobs.com/jobs/5571304-0/business-process-analyst-ii-environmental-health",
+      "date_posted": "",
+      "salary": "$93,554.36 - $126,596.56 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV"
+    }
+  ]
 }

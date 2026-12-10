@@ -1,18 +1,12 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-09 17:35 UTC*
+*Last updated: 2026-12-10 19:18 UTC*
 
-**3 new role(s)** since last run · 3 total in last 24h
+**2 new role(s)** since last run · 3 total in last 24h
 
-### [Senior Environmental Scientist/Compliance Specialist (Remote)](https://www.linkedin.com/jobs/view/4489412218/) — Tetra Tech
-- 📍 **Location:** Diamond Bar, CA
-- 💰 **Salary:** $90K–$110K annually
-- 🕒 **Posted:** 2026-12-08
+### [Hydrogeologist – Water Resources Group (Brisbane, Perth, Melbourne or Sydney)](https://www.linkedin.com/jobs/view/4500637678/) — Geosyntec Consultants
+- 📍 **Location:** Greater Sydney Area
+- 🕒 **Posted:** 2026-12-10
 
-### [Environmental Compliance Project Manager (Hybrid)](https://www.linkedin.com/jobs/view/4496543262/) — Tetra Tech
-- 📍 **Location:** Portland, OR
-- 💰 **Salary:** $100,000-$150,000
-- 🕒 **Posted:** 2026-12-08
-
-### [Principal Environmental Scientist – Contaminated Land - Relocate to Darwin](https://www.linkedin.com/jobs/view/4499053629/) — AECOM
-- 📍 **Location:** Sydney, New South Wales, Australia
-- 🕒 **Posted:** 2026-12-08
+### [Air Pollution Specialist](https://www.linkedin.com/jobs/view/4494442731/) — California Air Resources Board
+- 📍 **Location:** Sacramento, CA
+- 🕒 **Posted:** 2026-12-09

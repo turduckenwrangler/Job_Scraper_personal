@@ -1,17 +1,8 @@
 {
-  "scraped_at": "2026-12-11 08:17 UTC",
-  "total": 10,
-  "new_count": 4,
+  "scraped_at": "2026-12-12 08:19 UTC",
+  "total": 8,
+  "new_count": 0,
   "jobs": [
-    {
-      "company": "Butte County",
-      "title": "Environmental Health Specialist I/II",
-      "location": "Oroville/Chico Area, CA",
-      "url": "https://www.governmentjobs.com/jobs/5566957-0/environmental-health-specialist-i-ii",
-      "date_posted": "",
-      "salary": "$58,593.60 - $86,736.00 Annually",
-      "ats": "NEOGOV"
-    },
     {
       "company": "Butte County",
       "title": "Environmental Health Specialist III",
@@ -22,21 +13,21 @@
       "ats": "NEOGOV"
     },
     {
+      "company": "Butte County",
+      "title": "Environmental Health Specialist I/II",
+      "location": "Oroville/Chico Area, CA",
+      "url": "https://www.governmentjobs.com/jobs/5566957-0/environmental-health-specialist-i-ii",
+      "date_posted": "",
+      "salary": "$58,593.60 - $86,736.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
       "company": "County of Marin",
       "title": "Supervising Environmental Health Specialist (Land Use)",
       "location": "San Rafael, CA",
       "url": "https://www.governmentjobs.com/jobs/5560880-0/supervising-environmental-health-specialist-land-use",
       "date_posted": "",
       "salary": "$131,830.40 - $160,222.40 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Riverside",
-      "title": "Business Process Analyst II - Environmental Health",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5571304-0/business-process-analyst-ii-environmental-health",
-      "date_posted": "",
-      "salary": "$93,554.36 - $126,596.56 Annually",
       "ats": "NEOGOV"
     },
     {
@@ -67,15 +58,6 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
-      "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
-      "ats": "NEOGOV"
-    },
-    {
       "company": "City of Oxnard",
       "title": "Wastewater Environmental Specialist",
       "location": "Oxnard, CA",
@@ -85,51 +67,14 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Trinity CA",
-      "title": "Environmental Compliance Specialist I/II- Planning & Cannabis",
-      "location": "Weaverville, CA",
-      "url": "https://www.governmentjobs.com/jobs/5577168-0/environmental-compliance-specialist-i-ii-planning-cannabis",
+      "company": "County of Riverside",
+      "title": "Associate Environmental Specialist",
+      "location": "Riverside",
+      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
       "date_posted": "",
-      "salary": "$5,788.74 - $7,049.80 Monthly",
+      "salary": "$86,740.16 - $132,980.74 Annually",
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Marin",
-      "title": "Supervising Environmental Health Specialist (Land Use)",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/5560880-0/supervising-environmental-health-specialist-land-use",
-      "date_posted": "",
-      "salary": "$131,830.40 - $160,222.40 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
-      "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "City of Oxnard",
-      "title": "Wastewater Environmental Specialist",
-      "location": "Oxnard, CA",
-      "url": "https://www.governmentjobs.com/jobs/5567663-0/wastewater-environmental-specialist",
-      "date_posted": "",
-      "salary": "$70,571.49 - $99,657.38 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Trinity CA",
-      "title": "Environmental Compliance Specialist I/II- Planning & Cannabis",
-      "location": "Weaverville, CA",
-      "url": "https://www.governmentjobs.com/jobs/5577168-0/environmental-compliance-specialist-i-ii-planning-cannabis",
-      "date_posted": "",
-      "salary": "$5,788.74 - $7,049.80 Monthly",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

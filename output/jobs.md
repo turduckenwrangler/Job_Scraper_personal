@@ -1,18 +1,14 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-12 19:19 UTC*
+*Last updated: 2026-12-13 18:36 UTC*
 
-**3 new role(s)** since last run · 3 total in last 24h
+**2 new role(s)** since last run · 2 total in last 24h
 
-### [Principal Geologist or Scientist - Environmental Assessment and Remediation](https://www.linkedin.com/jobs/view/4440795550/) — Geosyntec Consultants
-- 📍 **Location:** Fresno, CA
-- 🕒 **Posted:** 2026-12-12
+### [Managing Scientist- Water Resources, Agricultural, or Nutrient Management (Ph.D.)](https://www.linkedin.com/jobs/view/4391892654/) — Exponent
+- 📍 **Location:** Pasadena, CA
+- 💰 **Salary:** USD $136,000.00 - USD $166,000.00 /Yr
+- 🕒 **Posted:** 2026-12-13
 
-### [Senior Project Manager (Groundwater Monitoring and Remediation Programs) - PG License Required](https://www.linkedin.com/jobs/view/4500534863/) — AECOM
-- 📍 **Location:** Westlake Village, CA
-- 💰 **Salary:** $135000 to $230000
-- 🕒 **Posted:** 2026-12-12
-
-### [Senior Environmental Data Manager](https://www.linkedin.com/jobs/view/4476813095/) — Geosyntec Consultants
-- 📍 **Location:** Rancho Cordova, CA
+### [Senior Environmental Data Manager](https://www.linkedin.com/jobs/view/4476295713/) — Geosyntec Consultants
+- 📍 **Location:** Davis, CA
 - 💰 **Salary:** $127,530/year - $178,540/year
-- 🕒 **Posted:** 2026-12-12
+- 🕒 **Posted:** 2026-12-13

@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-04 23:16 UTC",
-  "total": 13,
+  "scraped_at": "2026-12-14 06:27 UTC",
+  "total": 15,
   "new_count": 0,
   "jobs": [
+    {
+      "company": "Department of Pesticide Regulation",
+      "title": "Associate Toxicologist",
+      "location": "Sacramento County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541851",
+      "date_posted": "2026-12-09",
+      "salary": "$7150.00 - $10289.00",
+      "ats": "CalCareers"
+    },
     {
       "company": "Department of Food & Agriculture",
       "title": "ENVIRONMENTAL SCIENTIST",
@@ -10,33 +19,6 @@
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=535323",
       "date_posted": "2026-10-13",
       "salary": "$4418.00 - $9321.00",
-      "ats": "CalCareers"
-    },
-    {
-      "company": "Department of Water Resources",
-      "title": "ENVIRONMENTAL SCIENTIST (00100762)",
-      "location": "Yolo County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536356",
-      "date_posted": "2026-11-16",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
-    {
-      "company": "State Water Resources Control Board",
-      "title": "Environmental Scientist",
-      "location": "Alameda County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539007",
-      "date_posted": "2026-11-18",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
-    {
-      "company": "State Water Resources Control Board",
-      "title": "Environmental Scientist",
-      "location": "El Dorado County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539345",
-      "date_posted": "2026-11-20",
-      "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },
     {
@@ -49,11 +31,11 @@
       "ats": "CalCareers"
     },
     {
-      "company": "State Water Resources Control Board",
+      "company": "Department of Water Resources",
       "title": "Environmental Scientist",
       "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540626",
-      "date_posted": "2026-11-20",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539457",
+      "date_posted": "2026-12-04",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },
@@ -67,30 +49,57 @@
       "ats": "CalCareers"
     },
     {
-      "company": "Department of Food & Agriculture",
-      "title": "ENVIRONMENTAL SCIENTIST",
+      "company": "Department of Water Resources",
+      "title": "Environmental Scientist",
       "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540907",
-      "date_posted": "2026-11-24",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541086",
+      "date_posted": "2026-12-10",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },
     {
       "company": "Department of Fish and Wildlife",
-      "title": "Environmental Scientist",
-      "location": "San Diego County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540999",
-      "date_posted": "2026-11-24",
+      "title": "Environmental Scientist - Terrestrial",
+      "location": "Yolo County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541256",
+      "date_posted": "2026-11-30",
       "salary": "$4551.00 - $9787.00",
       "ats": "CalCareers"
     },
     {
       "company": "Department of Water Resources",
+      "title": "Environmental Compliance & Monitoring Specialist",
+      "location": "Yolo County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541721",
+      "date_posted": "2026-12-07",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Pesticide Regulation",
       "title": "Environmental Scientist",
       "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539457",
-      "date_posted": "2026-12-04",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542461",
+      "date_posted": "2026-12-10",
       "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "State Water Resources Control Board",
+      "title": "Environmental Scientist",
+      "location": "San Luis Obispo County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542476",
+      "date_posted": "2026-12-10",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Pesticide Regulation",
+      "title": "Senior Environmental Scientist (Supervisory)",
+      "location": "Sacramento County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541900",
+      "date_posted": "2026-12-07",
+      "salary": "$10854.00 - $13493.00",
       "ats": "CalCareers"
     },
     {
@@ -112,11 +121,20 @@
       "ats": "CalCareers"
     },
     {
-      "company": "Department of Resources Recycling & Recovery",
-      "title": "Senior Environmental Scientist (Specialist)",
-      "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541847",
-      "date_posted": "2026-12-04",
+      "company": "Department of Toxic Substances Control",
+      "title": "SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)",
+      "location": "Los Angeles County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538606",
+      "date_posted": "2026-12-10",
+      "salary": "$8055.00 - $11269.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Toxic Substances Control",
+      "title": "Senior Environmental Scientist",
+      "location": "Orange County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541924",
+      "date_posted": "2026-12-07",
       "salary": "$8055.00 - $11269.00",
       "ats": "CalCareers"
     }

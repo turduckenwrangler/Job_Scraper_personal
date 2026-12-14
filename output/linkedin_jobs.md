@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-13 06:37 UTC*
+*Last updated: 2026-12-14 06:26 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Senior Environmental Scientist/Planner](https://www.linkedin.com/jobs/view/4500937995/) — Onterris
+- 📍 **Location:** Darwin, Northern Territory, Australia
+- 🕒 **Posted:** 2026-12-14

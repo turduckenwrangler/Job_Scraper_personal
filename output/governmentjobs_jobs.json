@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-13 06:38 UTC",
-  "total": 5,
-  "new_count": 0,
+  "scraped_at": "2026-12-14 06:28 UTC",
+  "total": 6,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Butte County",
@@ -31,6 +31,15 @@
       "ats": "NEOGOV"
     },
     {
+      "company": "Santa Clarita Valley Water Agency",
+      "title": "Water Quality Specialist I, II, Senior",
+      "location": "Santa Clarita, CA",
+      "url": "https://www.governmentjobs.com/jobs/5563314-0/water-quality-specialist-i-ii-senior",
+      "date_posted": "",
+      "salary": "$94,764.84 - $102,024.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
       "company": "City of Oxnard",
       "title": "Wastewater Environmental Specialist",
       "location": "Oxnard, CA",
@@ -49,5 +58,15 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Santa Clarita Valley Water Agency",
+      "title": "Water Quality Specialist I, II, Senior",
+      "location": "Santa Clarita, CA",
+      "url": "https://www.governmentjobs.com/jobs/5563314-0/water-quality-specialist-i-ii-senior",
+      "date_posted": "",
+      "salary": "$94,764.84 - $102,024.00 Annually",
+      "ats": "NEOGOV"
+    }
+  ]
 }

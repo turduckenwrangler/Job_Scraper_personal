@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-14 06:28 UTC",
+  "scraped_at": "2026-12-15 12:52 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 2,
   "jobs": [
     {
       "company": "Butte County",
@@ -40,32 +40,41 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "City of Oxnard",
-      "title": "Wastewater Environmental Specialist",
-      "location": "Oxnard, CA",
-      "url": "https://www.governmentjobs.com/jobs/5567663-0/wastewater-environmental-specialist",
+      "company": "Irvine Ranch Water District",
+      "title": "Director of Water Quality & Regulatory Compliance",
+      "location": "Irvine, CA",
+      "url": "https://www.governmentjobs.com/jobs/5580156-0/director-of-water-quality-regulatory-compliance",
       "date_posted": "",
-      "salary": "$70,571.49 - $99,657.38 Annually",
+      "salary": "$201,276.00 - $275,472.00 Annually",
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Riverside",
-      "title": "Associate Environmental Specialist",
-      "location": "Riverside",
-      "url": "https://www.governmentjobs.com/jobs/5562632-0/associate-environmental-specialist",
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
       "date_posted": "",
-      "salary": "$86,740.16 - $132,980.74 Annually",
+      "salary": "",
       "ats": "NEOGOV"
     }
   ],
   "new_jobs": [
     {
-      "company": "Santa Clarita Valley Water Agency",
-      "title": "Water Quality Specialist I, II, Senior",
-      "location": "Santa Clarita, CA",
-      "url": "https://www.governmentjobs.com/jobs/5563314-0/water-quality-specialist-i-ii-senior",
+      "company": "Irvine Ranch Water District",
+      "title": "Director of Water Quality & Regulatory Compliance",
+      "location": "Irvine, CA",
+      "url": "https://www.governmentjobs.com/jobs/5580156-0/director-of-water-quality-regulatory-compliance",
       "date_posted": "",
-      "salary": "$94,764.84 - $102,024.00 Annually",
+      "salary": "$201,276.00 - $275,472.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
+      "date_posted": "",
+      "salary": "",
       "ats": "NEOGOV"
     }
   ]

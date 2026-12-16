@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-15 12:52 UTC",
+  "scraped_at": "2026-12-16 08:17 UTC",
   "total": 6,
-  "new_count": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "County of Napa",
+      "title": "Environmental Health Specialist",
+      "location": "Napa, CA",
+      "url": "https://www.governmentjobs.com/jobs/5579171-0/environmental-health-specialist",
+      "date_posted": "",
+      "salary": "$86,756.80 - $121,888.00 Annually",
+      "ats": "NEOGOV"
+    },
     {
       "company": "Butte County",
       "title": "Environmental Health Specialist III",
@@ -31,15 +40,6 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "Santa Clarita Valley Water Agency",
-      "title": "Water Quality Specialist I, II, Senior",
-      "location": "Santa Clarita, CA",
-      "url": "https://www.governmentjobs.com/jobs/5563314-0/water-quality-specialist-i-ii-senior",
-      "date_posted": "",
-      "salary": "$94,764.84 - $102,024.00 Annually",
-      "ats": "NEOGOV"
-    },
-    {
       "company": "Irvine Ranch Water District",
       "title": "Director of Water Quality & Regulatory Compliance",
       "location": "Irvine, CA",
@@ -60,21 +60,12 @@
   ],
   "new_jobs": [
     {
-      "company": "Irvine Ranch Water District",
-      "title": "Director of Water Quality & Regulatory Compliance",
-      "location": "Irvine, CA",
-      "url": "https://www.governmentjobs.com/jobs/5580156-0/director-of-water-quality-regulatory-compliance",
+      "company": "County of Napa",
+      "title": "Environmental Health Specialist",
+      "location": "Napa, CA",
+      "url": "https://www.governmentjobs.com/jobs/5579171-0/environmental-health-specialist",
       "date_posted": "",
-      "salary": "$201,276.00 - $275,472.00 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "County of Santa Barbara",
-      "title": "Hazardous Materials Specialist I/II",
-      "location": "Santa Barbara, CA",
-      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
-      "date_posted": "",
-      "salary": "",
+      "salary": "$86,756.80 - $121,888.00 Annually",
       "ats": "NEOGOV"
     }
   ]

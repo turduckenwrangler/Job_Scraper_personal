@@ -1,11 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Environmental / Toxicology Roles
-*Last updated: 2026-12-15 12:52 UTC*
+*Last updated: 2026-12-16 08:17 UTC*
 
-**2 new role(s)** since last run · 6 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 6 total in recent GovernmentJobs postings
 
-### [Director of Water Quality & Regulatory Compliance](https://www.governmentjobs.com/jobs/5580156-0/director-of-water-quality-regulatory-compliance) — Irvine Ranch Water District
-- 📍 **Location:** Irvine, CA
-- 💰 **Salary:** $201,276.00 - $275,472.00 Annually
-
-### [Hazardous Materials Specialist I/II](https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii) — County of Santa Barbara
-- 📍 **Location:** Santa Barbara, CA
+### [Environmental Health Specialist](https://www.governmentjobs.com/jobs/5579171-0/environmental-health-specialist) — County of Napa
+- 📍 **Location:** Napa, CA
+- 💰 **Salary:** $86,756.80 - $121,888.00 Annually

@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16 08:17 UTC",
+  "scraped_at": "2026-12-16 23:41 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "County of Napa",
@@ -58,15 +58,5 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of Napa",
-      "title": "Environmental Health Specialist",
-      "location": "Napa, CA",
-      "url": "https://www.governmentjobs.com/jobs/5579171-0/environmental-health-specialist",
-      "date_posted": "",
-      "salary": "$86,756.80 - $121,888.00 Annually",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

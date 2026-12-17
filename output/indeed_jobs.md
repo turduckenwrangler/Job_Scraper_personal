@@ -1,34 +1,43 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-09 13:42 UTC*
+*Last updated: 2026-12-17 03:59 UTC*
 
-**6 new role(s)** since last run · 6 total in last 24h
+**8 new role(s)** since last run · 8 total in last 24h
 
-### [SENIOR ENVIRONMENTAL SCIENTIST (SUPERVISORY)](https://www.indeed.com/viewjob?jk=238f6e91bfc9aad3) — Department Of Food & Agriculture
-- 📍 **Location:** CA, USA
-- 💰 **Salary:** $11k–$13k/mo
-- 🕒 **Posted:** 2026-12-09
-
-### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=c48093bfb9e16aa1) — DEPARTMENT OF FISH AND WILDLIFE
+### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=8f5da8bf4c8a0477) — Office of Energy Infrastructure Safety
 - 📍 **Location:** CA, USA
 - 💰 **Salary:** $4551–$9787/mo
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)](https://www.indeed.com/viewjob?jk=f445060dfbdc5468) — DEPARTMENT OF FISH AND WILDLIFE
+### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=526e504af52f13e6) — DEPARTMENT OF FISH AND WILDLIFE
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $4551–$9787/mo
+- 🕒 **Posted:** 2026-12-16
+
+### [SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)](https://www.indeed.com/viewjob?jk=e267be4001d895ea) — DEPARTMENT OF FISH AND WILDLIFE
 - 📍 **Location:** CA, USA
 - 💰 **Salary:** $8055–$11k/mo
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior Environmental Scientist/Compliance Specialist (Remote)](https://www.indeed.com/viewjob?jk=a08d16879bba184b) — Tetra Tech
-- 📍 **Location:** Diamond Bar, CA, USA
-- 💰 **Salary:** $90k–$110k/yr
-- 🕒 **Posted:** 2026-12-08
+### [SENIOR ENVIRONMENTAL SCIENTIST (SUPERVISORY)](https://www.indeed.com/viewjob?jk=e8549e0461efa0b9) — Caltrans - CA Dept. of Transportation
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $11k–$13k/mo
+- 🕒 **Posted:** 2026-12-16
 
-### [Environmental Protection Specialist](https://www.indeed.com/viewjob?jk=fcb804658d2beeed) — Federal Emergency Management Agency
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $77k–$145k/yr
-- 🕒 **Posted:** 2026-12-09
+### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=52e6ff2f640a9b27) — DEPARTMENT OF FISH AND WILDLIFE
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $4551–$9787/mo
+- 🕒 **Posted:** 2026-12-16
 
-### [Hazardous Materials Specialist I/II](https://www.indeed.com/viewjob?jk=9cb84e0befbaeb9d) — County of Santa Barbara
-- 📍 **Location:** Santa Barbara, CA, USA
-- 💰 **Salary:** $79k–$108k/yr
-- 🕒 **Posted:** 2026-12-08
+### [Senior Environmental Specialist- Air Quality and Energy](https://www.indeed.com/viewjob?jk=2ae1febb2d26aa6b) — Port of Portland
+- 📍 **Location:** Portland, OR, USA
+- 💰 **Salary:** $87k–$122k/yr
+- 🕒 **Posted:** 2026-12-16
+
+### [Environmental Scientist - Environmental Impact Assessment and Approvals](https://au.indeed.com/viewjob?jk=84636c9a0ee58edf) — Jacobs
+- 📍 **Location:** Perth, WA, Australia
+- 🕒 **Posted:** 2026-12-17
+
+### [Environmental Scientist](https://au.indeed.com/viewjob?jk=3cf4e99389a11976) — Alliance Geotechnical Pty Ltd
+- 📍 **Location:** Seven Hills, NSW, Australia
+- 💰 **Salary:** $80k–$85k/yr
+- 🕒 **Posted:** 2026-12-17

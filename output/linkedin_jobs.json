@@ -1,27 +1,7 @@
 {
-  "scraped_at": "2026-12-17 03:58 UTC",
-  "total": 1,
-  "new_count": 1,
-  "jobs": [
-    {
-      "company": "Buloke Shire Council",
-      "title": "Environmental Health Officer",
-      "location": "Charlton, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502307919/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    }
-  ],
-  "new_jobs": [
-    {
-      "company": "Buloke Shire Council",
-      "title": "Environmental Health Officer",
-      "location": "Charlton, Victoria, Australia",
-      "url": "https://www.linkedin.com/jobs/view/4502307919/",
-      "date_posted": "2026-12-17",
-      "salary": "",
-      "ats": "LinkedIn"
-    }
-  ]
+  "scraped_at": "2026-12-17 20:22 UTC",
+  "total": 0,
+  "new_count": 0,
+  "jobs": [],
+  "new_jobs": []
 }

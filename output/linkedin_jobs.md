@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-17 03:58 UTC*
+*Last updated: 2026-12-17 20:22 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**0 new role(s)** since last run · 0 total in last 1h
 
-### [Environmental Health Officer](https://www.linkedin.com/jobs/view/4502307919/) — Buloke Shire Council
-- 📍 **Location:** Charlton, Victoria, Australia
-- 🕒 **Posted:** 2026-12-17
+No new roles since the last run.

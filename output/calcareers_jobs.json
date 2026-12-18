@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17 20:27 UTC",
+  "scraped_at": "2026-12-18 20:27 UTC",
   "total": 16,
   "new_count": 0,
   "jobs": [
@@ -94,21 +94,21 @@
       "ats": "CalCareers"
     },
     {
-      "company": "Department of Pesticide Regulation",
-      "title": "Senior Environmental Scientist (Supervisory)",
-      "location": "Sacramento County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541900",
-      "date_posted": "2026-12-07",
-      "salary": "$10854.00 - $13493.00",
-      "ats": "CalCareers"
-    },
-    {
       "company": "State Air Resources Board",
       "title": "Air Pollution Specialist",
       "location": "Sacramento County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540993",
       "date_posted": "2026-11-24",
       "salary": "$5918.00 - $11455.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Water Resources",
+      "title": "DCP Water Quality Implementation Manager",
+      "location": "Sacramento County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542108",
+      "date_posted": "2026-12-18",
+      "salary": "$12551.00 - $15602.00",
       "ats": "CalCareers"
     },
     {

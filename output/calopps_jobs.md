@@ -1,5 +1,5 @@
 # 🏛 CalOpps — California Local-Agency Environmental / Toxicology Roles
-*Last updated: 2026-12-17 20:37 UTC*
+*Last updated: 2026-12-18 20:34 UTC*
 
 **0 new role(s)** since last run · 3 total in recent CalOpps postings
 

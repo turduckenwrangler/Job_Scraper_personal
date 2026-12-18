@@ -1,13 +1,9 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-17 20:23 UTC*
+*Last updated: 2026-12-18 00:21 UTC*
 
-**2 new role(s)** since last run · 8 total in last 24h
+**1 new role(s)** since last run · 9 total in last 24h
 
-### [SENIOR ENVIRONMENTAL SCIENTIST (SUPERVISORY)](https://www.indeed.com/viewjob?jk=806c8c9dc6ba5da2) — DEPARTMENT OF FISH AND WILDLIFE
-- 📍 **Location:** CA, USA
-- 💰 **Salary:** $11k–$13k/mo
-- 🕒 **Posted:** 2026-12-17
-
-### [Environmental Scientist](https://au.indeed.com/viewjob?jk=dc76a0a901130fe1) — WSP
-- 📍 **Location:** Sydney, NSW, Australia
+### [Early Career Environmental Scientist](https://www.indeed.com/viewjob?jk=648c0a33abe40133) — EA Engineering Science and Technology
+- 📍 **Location:** Sacramento, CA, USA
+- 💰 **Salary:** $72k–$80k/yr
 - 🕒 **Posted:** 2026-12-17

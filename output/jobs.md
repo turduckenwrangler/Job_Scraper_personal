@@ -1,6 +1,13 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-17 10:52 UTC*
+*Last updated: 2026-12-18 10:42 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**2 new role(s)** since last run · 2 total in last 24h
 
-No new priority-employer roles since the last run.
+### [Principal Toxicologist (Ph.D.)](https://www.linkedin.com/jobs/view/4322069915/) — Exponent
+- 📍 **Location:** Oakland, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Managing Scientist- Water Resources, Agricultural, or Nutrient Management (Ph.D.)](https://www.linkedin.com/jobs/view/4391879741/) — Exponent
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** USD $136,000.00 - USD $166,000.00 /Yr
+- 🕒 **Posted:** 2026-12-17

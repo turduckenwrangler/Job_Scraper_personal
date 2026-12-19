@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-18 20:34 UTC",
+  "scraped_at": "2026-12-19 19:53 UTC",
   "total": 7,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Carlsbad, City of (CA)",
@@ -67,15 +67,5 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Carlsbad, City of (CA)",
-      "title": "Senior Environmental Specialist",
-      "location": "Carlsbad, CA",
-      "url": "https://www.governmentjobs.com/jobs/5579398-0/senior-environmental-specialist",
-      "date_posted": "",
-      "salary": "$100,672.00 - $122,449.60 Annually",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

@@ -1,8 +1,17 @@
 {
-  "scraped_at": "2026-12-18 20:34 UTC",
-  "total": 3,
-  "new_count": 0,
+  "scraped_at": "2026-12-19 19:53 UTC",
+  "total": 4,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Simi Valley",
+      "title": "Environmental Compliance Inspector",
+      "location": "Ventura County",
+      "url": "https://www.calopps.org/simi-valley/job-20797958",
+      "date_posted": "",
+      "salary": "$33.65-$43.65 Hourly",
+      "ats": "CalOpps"
+    },
     {
       "company": "Valley Water",
       "title": "Associate Water Resources Specialist- Stream Maintenance Program",
@@ -31,5 +40,15 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Simi Valley",
+      "title": "Environmental Compliance Inspector",
+      "location": "Ventura County",
+      "url": "https://www.calopps.org/simi-valley/job-20797958",
+      "date_posted": "",
+      "salary": "$33.65-$43.65 Hourly",
+      "ats": "CalOpps"
+    }
+  ]
 }

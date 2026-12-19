@@ -1,6 +1,8 @@
 # 🏛 CalOpps — California Local-Agency Environmental / Toxicology Roles
-*Last updated: 2026-12-18 20:34 UTC*
+*Last updated: 2026-12-19 19:53 UTC*
 
-**0 new role(s)** since last run · 3 total in recent CalOpps postings
+**1 new role(s)** since last run · 4 total in recent CalOpps postings
 
-No new CalOpps roles since the last run.
+### [Environmental Compliance Inspector](https://www.calopps.org/simi-valley/job-20797958) — Simi Valley
+- 📍 **Location:** Ventura County
+- 💰 **Salary:** $33.65-$43.65 Hourly

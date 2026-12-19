@@ -1,14 +1,18 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-19 00:23 UTC*
+*Last updated: 2026-12-19 05:52 UTC*
 
-**2 new role(s)** since last run · 2 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-### [Drinking Water & Reuse Technologist](https://www.linkedin.com/jobs/view/4504191254/) — Jacobs
-- 📍 **Location:** Portland, OR
-- 💰 **Salary:** $126,300.00/yr - $254,200.00/yr
-- 🕒 **Posted:** 2026-12-18
+### [Scientist II, PBPK](https://www.linkedin.com/jobs/view/4504313585/) — Revolution Medicines
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $132,000 - $166,000 USD
+- 🕒 **Posted:** 2026-12-19
 
-### [Drinking Water & Reuse Technologist](https://www.linkedin.com/jobs/view/4504180855/) — Jacobs
-- 📍 **Location:** Corvallis, OR
-- 💰 **Salary:** $126,300.00/yr - $254,200.00/yr
-- 🕒 **Posted:** 2026-12-18
+### [Director, PBPK](https://www.linkedin.com/jobs/view/4504314507/) — Revolution Medicines
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $211,000 - $264,000 USD
+- 🕒 **Posted:** 2026-12-19
+
+### [Associate Project Manager, Environmental Compliance](https://www.linkedin.com/jobs/view/4502770961/) — The AES Corporation
+- 📍 **Location:** California, United States
+- 🕒 **Posted:** 2026-12-19

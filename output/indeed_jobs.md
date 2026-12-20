@@ -1,5 +1,5 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-19 22:35 UTC*
+*Last updated: 2026-12-20 01:28 UTC*
 
 **0 new role(s)** since last run · 3 total in last 24h
 

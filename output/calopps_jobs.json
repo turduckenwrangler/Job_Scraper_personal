@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19 19:53 UTC",
+  "scraped_at": "2026-12-20 20:08 UTC",
   "total": 4,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Simi Valley",
@@ -40,15 +40,5 @@
       "ats": "CalOpps"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Simi Valley",
-      "title": "Environmental Compliance Inspector",
-      "location": "Ventura County",
-      "url": "https://www.calopps.org/simi-valley/job-20797958",
-      "date_posted": "",
-      "salary": "$33.65-$43.65 Hourly",
-      "ats": "CalOpps"
-    }
-  ]
+  "new_jobs": []
 }

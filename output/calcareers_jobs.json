@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22 21:28 UTC",
-  "total": 14,
+  "scraped_at": "2026-12-23 21:12 UTC",
+  "total": 15,
   "new_count": 0,
   "jobs": [
     {
@@ -67,6 +67,15 @@
       "ats": "CalCareers"
     },
     {
+      "company": "State Water Resources Control Board",
+      "title": "Environmental Scientist",
+      "location": "Sacramento County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542754",
+      "date_posted": "2026-12-15",
+      "salary": "$4551.00 - $9787.00",
+      "ats": "CalCareers"
+    },
+    {
       "company": "Office of Energy Infrastructure Safety",
       "title": "Environmental Scientist-Inspector",
       "location": "Sacramento County",
@@ -94,15 +103,6 @@
       "ats": "CalCareers"
     },
     {
-      "company": "Department of Fish and Wildlife",
-      "title": "Environmental Scientist",
-      "location": "Yolo County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542980",
-      "date_posted": "2026-12-15",
-      "salary": "$4551.00 - $9787.00",
-      "ats": "CalCareers"
-    },
-    {
       "company": "Department of Water Resources",
       "title": "DCP Water Quality Implementation Manager",
       "location": "Sacramento County",
@@ -126,6 +126,15 @@
       "location": "Los Angeles County",
       "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538606",
       "date_posted": "2026-12-10",
+      "salary": "$8055.00 - $11269.00",
+      "ats": "CalCareers"
+    },
+    {
+      "company": "Department of Toxic Substances Control",
+      "title": "Senior Environmental Scientist",
+      "location": "Orange County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541924",
+      "date_posted": "2026-12-07",
       "salary": "$8055.00 - $11269.00",
       "ats": "CalCareers"
     }

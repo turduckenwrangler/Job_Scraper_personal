@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 21:19 UTC",
-  "total": 5,
-  "new_count": 1,
+  "scraped_at": "2026-12-25 21:21 UTC",
+  "total": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "County of Napa",
@@ -19,15 +19,6 @@
       "url": "https://www.governmentjobs.com/jobs/5570132-0/environmental-health-division-manager-i-ii",
       "date_posted": "",
       "salary": "$110,925.27 - $170,451.03 Annually",
-      "ats": "NEOGOV"
-    },
-    {
-      "company": "City of Laguna Beach",
-      "title": "Water Quality Inspector",
-      "location": "CA 92651, CA",
-      "url": "https://www.governmentjobs.com/jobs/5569648-0/water-quality-inspector",
-      "date_posted": "",
-      "salary": "$84,248.00 - $118,506.00 Annually",
       "ats": "NEOGOV"
     },
     {
@@ -49,15 +40,5 @@
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Ventura County",
-      "title": "Environmental Health Division Manager I/II",
-      "location": "Ventura; requires travel throughout Ventura County and California, CA",
-      "url": "https://www.governmentjobs.com/jobs/5570132-0/environmental-health-division-manager-i-ii",
-      "date_posted": "",
-      "salary": "$110,925.27 - $170,451.03 Annually",
-      "ats": "NEOGOV"
-    }
-  ]
+  "new_jobs": []
 }

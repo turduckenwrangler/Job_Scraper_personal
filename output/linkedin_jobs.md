@@ -1,6 +1,6 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-26 19:46 UTC*
+*Last updated: 2026-12-26 23:59 UTC*
 
-**0 new role(s)** since last run · 1 total in last 1h
+**0 new role(s)** since last run · 0 total in last 1h
 
 No new roles since the last run.

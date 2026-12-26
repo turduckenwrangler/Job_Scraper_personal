@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-25 21:21 UTC",
-  "total": 4,
-  "new_count": 0,
+  "scraped_at": "2026-12-26 20:09 UTC",
+  "total": 7,
+  "new_count": 4,
   "jobs": [
     {
       "company": "County of Napa",
@@ -31,14 +31,78 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "Carlsbad, City of (CA)",
-      "title": "Senior Environmental Specialist",
-      "location": "Carlsbad, CA",
-      "url": "https://www.governmentjobs.com/jobs/5579398-0/senior-environmental-specialist",
+      "company": "City of San Diego",
+      "title": "Hazardous Materials Inspector II",
+      "location": "City of San Diego, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582925-0/hazardous-materials-inspector-ii",
       "date_posted": "",
-      "salary": "$100,672.00 - $122,449.60 Annually",
+      "salary": "$92,872.00 - $112,611.20 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "City of San Diego",
+      "title": "Hazardous Materials Inspector I",
+      "location": "City of San Diego, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582783-0/hazardous-materials-inspector-i",
+      "date_posted": "",
+      "salary": "$78,686.40 - $95,368.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Mendocino",
+      "title": "Hazardous Materials Operations Specialist",
+      "location": "Ukiah, CA",
+      "url": "https://www.governmentjobs.com/jobs/5583163-0/hazardous-materials-operations-specialist",
+      "date_posted": "",
+      "salary": "$70,345.60 - $85,488.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
+      "date_posted": "",
+      "salary": "",
       "ats": "NEOGOV"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "City of San Diego",
+      "title": "Hazardous Materials Inspector II",
+      "location": "City of San Diego, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582925-0/hazardous-materials-inspector-ii",
+      "date_posted": "",
+      "salary": "$92,872.00 - $112,611.20 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "City of San Diego",
+      "title": "Hazardous Materials Inspector I",
+      "location": "City of San Diego, CA",
+      "url": "https://www.governmentjobs.com/jobs/5582783-0/hazardous-materials-inspector-i",
+      "date_posted": "",
+      "salary": "$78,686.40 - $95,368.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Mendocino",
+      "title": "Hazardous Materials Operations Specialist",
+      "location": "Ukiah, CA",
+      "url": "https://www.governmentjobs.com/jobs/5583163-0/hazardous-materials-operations-specialist",
+      "date_posted": "",
+      "salary": "$70,345.60 - $85,488.00 Annually",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Santa Barbara",
+      "title": "Hazardous Materials Specialist I/II",
+      "location": "Santa Barbara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii",
+      "date_posted": "",
+      "salary": "",
+      "ats": "NEOGOV"
+    }
+  ]
 }

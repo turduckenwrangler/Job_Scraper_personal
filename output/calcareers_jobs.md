@@ -1,5 +1,5 @@
 # 🏛 CalCareers — California State Environmental / Toxicology Roles
-*Last updated: 2026-12-26 20:01 UTC*
+*Last updated: 2026-12-27 20:31 UTC*
 
 **0 new role(s)** since last run · 15 total in current CalCareers postings
 

@@ -1,19 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Environmental / Toxicology Roles
-*Last updated: 2026-12-26 20:09 UTC*
+*Last updated: 2026-12-27 20:42 UTC*
 
-**4 new role(s)** since last run · 7 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 8 total in recent GovernmentJobs postings
 
-### [Hazardous Materials Inspector II](https://www.governmentjobs.com/jobs/5582925-0/hazardous-materials-inspector-ii) — City of San Diego
-- 📍 **Location:** City of San Diego, CA
-- 💰 **Salary:** $92,872.00 - $112,611.20 Annually
-
-### [Hazardous Materials Inspector I](https://www.governmentjobs.com/jobs/5582783-0/hazardous-materials-inspector-i) — City of San Diego
-- 📍 **Location:** City of San Diego, CA
-- 💰 **Salary:** $78,686.40 - $95,368.00 Annually
-
-### [Hazardous Materials Operations Specialist](https://www.governmentjobs.com/jobs/5583163-0/hazardous-materials-operations-specialist) — County of Mendocino
-- 📍 **Location:** Ukiah, CA
-- 💰 **Salary:** $70,345.60 - $85,488.00 Annually
-
-### [Hazardous Materials Specialist I/II](https://www.governmentjobs.com/jobs/5550253-0/hazardous-materials-specialist-i-ii) — County of Santa Barbara
-- 📍 **Location:** Santa Barbara, CA
+### [Senior Environmental Specialist](https://www.governmentjobs.com/jobs/5579398-0/senior-environmental-specialist) — Carlsbad, City of (CA)
+- 📍 **Location:** Carlsbad, CA
+- 💰 **Salary:** $100,672.00 - $122,449.60 Annually

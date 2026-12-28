@@ -1,6 +1,9 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-27 10:50 UTC*
+*Last updated: 2026-12-28 11:59 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new priority-employer roles since the last run.
+### [Lead Consultant, Environmental Compliance and Due Diligence](https://www.linkedin.com/jobs/view/4506656165/) — Ramboll
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $85,000 - $98,000 per year
+- 🕒 **Posted:** 2026-12-27

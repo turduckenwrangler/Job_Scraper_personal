@@ -1,6 +1,8 @@
 # 🏛 Priority Employers — Environmental / Toxicology Roles
-*Last updated: 2026-12-31 12:07 UTC*
+*Last updated: 2027-01-01 12:22 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new priority-employer roles since the last run.
+### [Environmental Specialist](https://www.linkedin.com/jobs/view/4507591990/) — Trinity Consultants Engineering & EHS Workforce Solutions
+- 📍 **Location:** Longview, WA
+- 🕒 **Posted:** 2026-12-31

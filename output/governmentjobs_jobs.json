@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-31 22:15 UTC",
-  "total": 8,
-  "new_count": 0,
+  "scraped_at": "2027-01-01 22:43 UTC",
+  "total": 9,
+  "new_count": 1,
   "jobs": [
     {
       "company": "County of Napa",
@@ -22,21 +22,21 @@
       "ats": "NEOGOV"
     },
     {
-      "company": "County of Santa Clara",
-      "title": "Senior Environmental Health Specialist",
-      "location": "Throughout the County of Santa Clara, CA",
-      "url": "https://www.governmentjobs.com/jobs/5573059-0/senior-environmental-health-specialist",
-      "date_posted": "",
-      "salary": "$125,440.64 - $151,925.28 Annually",
-      "ats": "NEOGOV"
-    },
-    {
       "company": "County of Humboldt",
       "title": "Senior Environmental Health Specialist",
       "location": "Eureka, CA",
       "url": "https://www.governmentjobs.com/jobs/5592008-0/senior-environmental-health-specialist",
       "date_posted": "",
       "salary": "$29.48 - $37.83 Hourly",
+      "ats": "NEOGOV"
+    },
+    {
+      "company": "County of Santa Clara",
+      "title": "Senior Environmental Health Specialist",
+      "location": "Throughout the County of Santa Clara, CA",
+      "url": "https://www.governmentjobs.com/jobs/5573059-0/senior-environmental-health-specialist",
+      "date_posted": "",
+      "salary": "$125,440.64 - $151,925.28 Annually",
       "ats": "NEOGOV"
     },
     {
@@ -74,7 +74,26 @@
       "date_posted": "",
       "salary": "$70,345.60 - $85,488.00 Annually",
       "ats": "NEOGOV"
+    },
+    {
+      "company": "Carlsbad, City of (CA)",
+      "title": "Senior Environmental Specialist",
+      "location": "Carlsbad, CA",
+      "url": "https://www.governmentjobs.com/jobs/5579398-0/senior-environmental-specialist",
+      "date_posted": "",
+      "salary": "$100,672.00 - $122,449.60 Annually",
+      "ats": "NEOGOV"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Carlsbad, City of (CA)",
+      "title": "Senior Environmental Specialist",
+      "location": "Carlsbad, CA",
+      "url": "https://www.governmentjobs.com/jobs/5579398-0/senior-environmental-specialist",
+      "date_posted": "",
+      "salary": "$100,672.00 - $122,449.60 Annually",
+      "ats": "NEOGOV"
+    }
+  ]
 }

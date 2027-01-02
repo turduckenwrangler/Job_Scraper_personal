@@ -1,27 +1,7 @@
 {
-  "scraped_at": "2027-01-01 12:22 UTC",
-  "total": 1,
-  "new_count": 1,
-  "jobs": [
-    {
-      "company": "Trinity Consultants Engineering & EHS Workforce Solutions",
-      "title": "Environmental Specialist",
-      "location": "Longview, WA",
-      "url": "https://www.linkedin.com/jobs/view/4507591990/",
-      "date_posted": "2026-12-31",
-      "salary": "",
-      "ats": "LinkedIn"
-    }
-  ],
-  "new_jobs": [
-    {
-      "company": "Trinity Consultants Engineering & EHS Workforce Solutions",
-      "title": "Environmental Specialist",
-      "location": "Longview, WA",
-      "url": "https://www.linkedin.com/jobs/view/4507591990/",
-      "date_posted": "2026-12-31",
-      "salary": "",
-      "ats": "LinkedIn"
-    }
-  ]
+  "scraped_at": "2027-01-02 11:36 UTC",
+  "total": 0,
+  "new_count": 0,
+  "jobs": [],
+  "new_jobs": []
 }
